@@ -139,7 +139,7 @@ const scrollToSection = (ref) => {
         </a>
         <div >
           <ul className=" hidden md:flex pr-[10px] items-center">
-            <a href="#"><li className="mx-[15px] text-gray-700 text-[16px] font-medium p-2 px-[14px] transition-transform duration-300   hover:text-black  dark:text-white dark:hover:text-green-500" onClick={() => scrollToSection(homeRef)}>Home</li></a>
+            <a href="#"><li className="mx-[15px] text-gray-700 text-[16px] font-medium p-2 px-[14px] transition-transform duration-300  hover:text-black  dark:text-white dark:hover:text-green-500" onClick={() => scrollToSection(homeRef)}>Home</li></a>
             <a href="#"><li className="mx-[15px] text-gray-700 text-[16px] font-medium p-2  px-[14px] transition-transform duration-300   hover:text-black  dark:text-white dark:hover:text-green-500" onClick={() => scrollToSection(galleryRef)}>Gallery</li></a>
             
             <a href="#"><li className="mx-[15px] text-gray-700 text-[16px] font-medium p-2  px-[14px] transition-transform duration-300   hover:text-black  dark:text-white dark:hover:text-green-500" onClick={() => scrollToSection(contactRef)}>Contact</li></a>
@@ -281,42 +281,40 @@ const scrollToSection = (ref) => {
         
         <div className='flex flex-col my-10 mx-3' >
           <h1 className='text-3xl pl-3 md:text-5xl md:pl-0 font-bold dark:text-white  text-center'>Get In Touch</h1>
-          <p className='my-3 pl-3 text-[18px] md:text-xl md:pl-0 text-gray-600 dark:text-white '>Have a project in mind or want to collaborate? We'd love to hear from you.</p>
-          <div className='flex justify-between flex-col md:flex-row'>
-            <div className='flex  flex-col'>
-              <h1 className='mt-10 ml-6 font-bold text-2xl md:text-4xl'>Contact Me</h1>
+          <p className='my-3 pl-3 text-[18px] md:text-xl md:pl-0 text-gray-600 dark:text-white text-center'>Have a project in mind or want to collaborate? We'd love to hear from you.</p>
+          
+          <div className='flex  flex-col md:flex-row md:justify-center gap-36'>
+            <div className=''>
+              <h1 className='mt-10 ml-6 font-bold text-2xl md:text-4xl dark:text-white '>Contact Me</h1>
               <div className='flex  mt-10'>
 
-                <img src="/Icons/mail.png" alt="mail" className=' inline-block relative w-full max-w-[15%] p-[10px] rounded-3xl mx-2  bg-gray-300 md:max-w-12' />
+                <img src="/Icons/mail.png" alt="mail" className=' inline-block relative w-full max-w-[15%] p-[10px] rounded-3xl mx-2  bg-gray-300 md:max-w-5 lg:max-w-12' />
                 <a href="mailto:atandraghosh08@gmail.com">
                   <p className='mt-[10px] ml-2 text-[17px] font-semibold dark:text-white'>atandraghosh08@gmail.com</p>
                 </a>
               </div>
               <div className='flex  mt-10'>
-                <img src="/Icons/phone.png" alt="phone" className=' relative w-full max-w-[15%] rounded-3xl mx-2 p-[10px] bg-gray-300 md:max-w-12 md:p-[10px]' />
+                <img src="/Icons/phone.png" alt="phone" className=' relative w-full max-w-[15%] rounded-3xl mx-2 p-[10px] bg-gray-300 md:max-w-5 lg:max-w-12 md:p-[10px]' />
                 <a href="tel:+916296950612">
                   <p className='mt-[10px] ml-2 text-[17px] font-semibold dark:text-white'>+91 6296950612</p>
                 </a>
               </div>
               <div className='flex  mt-10'>
-                <img src="/Icons/location.png" alt="location" className=' inline-block relative w-full max-w-[15%] rounded-3xl mx-2 p-[12px] bg-gray-300 md:max-w-12' />
+                <img src="/Icons/location.png" alt="location" className=' inline-block relative w-full max-w-[15%] rounded-3xl mx-2 p-[12px] bg-gray-300 md:max-w-5 lg:max-w-12' />
                 <a href="https://maps.app.goo.gl/SwksMMZQdxktTV6T9">
                   <p className='mt-[10px] ml-2 text-[17px] font-semibold dark:text-white'>Amta, West Bengal</p>
                 </a>
               </div>
             </div>
-            <div className='flex  flex-col'>
-              <h1 className='mt-10 ml-6 font-bold text-2xl md:text-4xl'>Socials</h1>
-              <div className='flex mt-10'>
-              <a href="http://github.com/tojo-22-26" target='_blank'><img src="/Icons/Github.png" alt="Github" className=' relative w-full max-w-[18%] rounded-2xl mx-2 p-[6px] bg-gray-300 md:max-w-12'/></a>
-              <a href="https://www.instagram.com/i_m_tojo/?utm_source=ig_web_button_share_sheet">
-                <img src="Icons/instagram.png" target="_blank" alt="Instagram" className=' relative w-full max-w-[18%] rounded-2xl mx-2 p-[6px] bg-gray-300 md:max-w-12'/>
-              </a>
-              <a href="https://www.linkedin.com/in/atandra-ghosh-081o/" target="_blank">
-                <img src="../Icons/linkedin.png" alt="LinkedIn" className=' relative w-full max-w-[18%] rounded-2xl mx-2 p-[6px] bg-gray-300 md:max-w-12' />
-              </a>
+            <div >
+              <h1 className='mt-2 ml-6 font-bold text-2xl md:text-4xl md:mt-10 dark:text-white'>Socials</h1>
+              <div className='flex flex-row relative max-w-full justify-center gap-1'>
+              <a href="http://github.com/tojo-22-26" target='_blank'><img src="../Icons/Github.png" alt="" className=' relative w-full max-w-[45%] rounded-3xl mt-10 mb-16 ml-4 p-[10px] bg-gray-300 md:max-w-5 lg:max-w-12 md:p-[10px] md:mt-9'/></a>
+              <a href="https://www.instagram.com/i_m_tojo/?utm_source=ig_web_button_share_sheet" target='_blank'><img src="../Icons/instagram.png" alt="insta" className=' relative w-full max-w-[45%] rounded-3xl mt-10 mb-16 ml-0 p-[10px] bg-gray-300 md:max-w-5 lg:max-w-12 md:p-[10px] md:mt-9 md:ml-4'/></a>
+              <a href="www.linkedin.com/in/atandra-ghosh-081o target='_blank'"><img src="../Icons/linkedin.png" alt="LinkedIn" className=' relative w-full max-w-[45%] rounded-3xl mt-10 mb-16 ml-0 p-[10px] bg-gray-300 md:max-w-5 lg:max-w-12 md:p-[10px] md:mt-9 md:ml-4'/></a>
               </div>
             </div>
+            
             
           </div>
         </div>
